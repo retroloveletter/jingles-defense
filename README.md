@@ -1,6 +1,6 @@
 # jingles-defense
 
-My first NES game and written by hand in 6502 assembly. It was inspired by old Windows 3.1 games. I had published 50 physical copies, each cart assembled by hand (NROM). 
+My first NES game and written by hand in 6502 assembly. It is based off Rodents Revenge, my favorite windows 3.1 game as a kid. I had published 50 physical copies, each cart assembled by hand (NROM). 
 
 Achieve a high score by trapping as many cats as you can by pushing movable blocks on the game board.
 
